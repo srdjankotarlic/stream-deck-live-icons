@@ -7,7 +7,7 @@
 By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, live event director and independent developer.
 
 1. **[itch.io · $4.99 once](https://srdjankotarlic.itch.io/kerf-live?utm_source=github&utm_medium=referral&utm_campaign=live-icons)**: get your files as soon as payment is confirmed. No GitHub account needed.
-2. **[Gumroad · $4.99 once](https://kotagimna.gumroad.com/l/kerf-live-stream-deck-icons)**: another option if the others do not work for you.
+2. **[Gumroad · $4.99 once](https://kotagimna.gumroad.com/l/kerf-live)**: another option if the others do not work for you.
 
 [20 icons free](https://srdjankotarlic.itch.io/kerf-live) · [Website](https://srdjankotarlic.github.io/stream-deck-live-icons/) · [FAQ](#faq)
 
@@ -62,7 +62,7 @@ Expressions, costume, glasses, wave and reset pose.
 - A short setup guide in English and Japanese
 
 1. **[itch.io, $4.99](https://srdjankotarlic.itch.io/kerf-live)**
-2. **[Gumroad, $4.99](https://kotagimna.gumroad.com/l/kerf-live-stream-deck-icons)**
+2. **[Gumroad, $4.99](https://kotagimna.gumroad.com/l/kerf-live)**
 
 ## Requirements
 
